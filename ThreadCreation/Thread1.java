@@ -1,4 +1,6 @@
-public class Thread1 implements Runnable {
+package ThreadCreation;
+
+public class Thread1 extends Thread {
     @Override
     public void run() {
         for (int i = 0; i < 5; i++) {
